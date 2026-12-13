@@ -32,26 +32,26 @@ Currently focusing on backend fundamentals, authentication, testing, and learnin
 <table>
   <tr>
     <td width="50%" valign="top">
+      <h3><a href="https://devsvyatoslav.github.io/fullstack-learning-2026/">🗺️ Full Stack Learning Hub</a></h3>
+      <p>An interactive roadmap and curated learning library for Python, web development, databases, testing, Docker, and AI agents.</p>
+      <sub>JavaScript · HTML · CSS · Learning resources</sub>
+    </td>
+    <td width="50%" valign="top">
       <h3><a href="https://github.com/DevSvyatoslav/mini-auth-app">🔐 Mini Auth App</a></h3>
       <p>A learning project with a FastAPI backend, registration, JWT login, SQLite, and a simple web interface.</p>
       <sub>Python · FastAPI · SQLAlchemy · SQLite</sub>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/DevSvyatoslav/My_first_dashboard">📊 AI Agents Dashboard</a></h3>
       <p>A responsive dashboard with theme and language switches. Agent data is sample data, not a live service.</p>
       <sub>HTML · CSS · JavaScript</sub>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/DevSvyatoslav/FOR_MY_AI">🧠 FOR_MY_AI</a></h3>
       <p>An experimental Python character-level RNN project, alongside notes about AI ideas.</p>
       <sub>Python · machine-learning experiment</sub>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Svyatoslav-33/Svyatoslav-33.github.io">🌐 Personal site</a></h3>
-      <p>A website project from my earlier GitHub account.</p>
-      <sub>HTML</sub>
     </td>
   </tr>
 </table>
