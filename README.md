@@ -1,80 +1,41 @@
 <div align="center">
 
-# Hi there, I'm Svyatoslav (DevSvyatoslav) 👋
+# Hi, I'm Svyatoslav 👋
 
-### 👨‍💻 Full Stack Developer (Python / JavaScript)
-*Building scalable Web Apps, APIs & Telegram Bots.*
+### Learning backend and full-stack development
 
-<!-- ✍️ **My Habr Blog:** [@DevSvyatoslav](https://habr.com/ru/users/DevSvyatoslav/) -->
+I build small web apps and Python projects while learning how to make them work reliably.
 
----
+[![GitHub](https://img.shields.io/badge/GitHub-DevSvyatoslav-181717?style=flat&logo=github)](https://github.com/DevSvyatoslav)
 
-### 🛠️ Technology Stack
-
-**⚡ Backend:**
-<br>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
-<!-- <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" /> -->
-<img src="https://img.shields.io/badge/aiogram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" />
-
-**🗄️ Databases:**
-<br>
-<img src="https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" />
-<img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" />
-<img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" />
-
-**🎨 Frontend:**
-<br>
-<img src="https://img.shields.io/badge/Vue.js_3-4FC08D?style=for-the-badge&logo=vue.js&logoColor=white" />
-<!-- <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" /> -->
-<img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" />
-<img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
-
-**🔧 DevOps & Tools:**
-<br>
-<!-- <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" /> -->
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
-
-**📚 Currently Learning:**
-<br>
-<img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
-<!-- <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" /> -->
-<!-- <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" /> -->
-<img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" />
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
+</div>
 
 ---
 
-### 🚀 What I Do
+### What I'm learning
 
-```python
-class Developer:
-    def __init__(self):
-        self.name = "Svyatoslav"
-        self.role = "Full Stack Developer"
-        self.languages = ["Python", "JavaScript", "TypeScript"]
-        self.motto = "Clean code, scalable solutions"
-    
-    def current_focus(self):
-        return ["FastAPI microservices", "Vue 3 + Vite", "Telegram Bots"]
-```
+`Python` · `FastAPI` · `SQLAlchemy` · `SQLite` · `HTML` · `CSS` · `JavaScript` · `Git`
+
+Currently focusing on backend fundamentals, authentication, testing, and the basics of AI.
+
+### Selected projects
+
+| Project | What it is |
+| --- | --- |
+| [Mini Auth App](https://github.com/DevSvyatoslav/mini-auth-app) | A learning project with a FastAPI backend, registration, JWT login, SQLite, and a simple web interface. |
+| [AI Agents Dashboard](https://github.com/DevSvyatoslav/My_first_dashboard) | A responsive HTML/CSS/JavaScript dashboard with theme and language switches. The agent data is sample data. |
+| [FOR_MY_AI](https://github.com/DevSvyatoslav/FOR_MY_AI) | An experimental Python character-level RNN project and notes about AI ideas. |
+
+### A bit about me
+
+- I learn by building projects and improving them step by step.
+- I’m especially interested in Python, web apps, and how AI systems work.
+- I value clear instructions, working software, and honest descriptions of what a project does.
 
 ---
 
-### 📊 GitHub Stats
+<div align="center">
 
-<!-- <img src="./metrics.plugin.languages.indepth.svg?v=2" width="100%"> -->>
+Thanks for stopping by!
 
-<!-- [![GitHub Streak](https://streak-stats.demolab.com?user=DevSvyatoslav&theme=tokyonight&hide_border=true)](https://github.com/DevSvyatoslav) -->
-<!-- --- -->
-<!--
-### 📫 Contact Me
-
-<a href="https://habr.com/ru/users/DevSvyatoslav/">
-  <img src="https://img.shields.io/badge/Habr-65A3BE?style=for-the-badge&logo=habr&logoColor=white" />
-</a>
--->
-```html
+</div>
